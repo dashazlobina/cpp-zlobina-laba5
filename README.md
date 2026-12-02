@@ -15,6 +15,8 @@
 
 Тестирование
 
+<img width="592" height="246" alt="image" src="https://github.com/user-attachments/assets/0cee77aa-68db-4488-bd00-1c24f596746f" />
+
 Задание 2, задача 6 
 
 Скопировать элементы заданного файла в квадратную матрицу размером n×n (если элементов
