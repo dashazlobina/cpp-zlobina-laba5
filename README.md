@@ -16,6 +16,7 @@
 Тестирование
 
 <img width="592" height="246" alt="image" src="https://github.com/user-attachments/assets/0cee77aa-68db-4488-bd00-1c24f596746f" />
+<img width="649" height="247" alt="image" src="https://github.com/user-attachments/assets/ec2cc05c-1928-45c4-a018-c3909d755834" />
 
 Задание 2, задача 6 
 
