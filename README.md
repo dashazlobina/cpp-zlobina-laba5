@@ -86,6 +86,9 @@
   
 Тестирование 
 
+<img width="486" height="193" alt="image" src="https://github.com/user-attachments/assets/45617f77-231e-469b-9f75-13d0335cdd19" />
+<img width="518" height="229" alt="image" src="https://github.com/user-attachments/assets/e6ac0692-95c0-4582-80a5-e6a438ef0028" />
+
 Задание 6, задача 6 
 
 Переписать в другой файл строки, в которых нет русских букв.
