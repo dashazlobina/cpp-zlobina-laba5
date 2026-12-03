@@ -103,5 +103,5 @@
 Тестирование 
 
 <img width="481" height="184" alt="image" src="https://github.com/user-attachments/assets/0eec90e3-5b33-4de0-9673-2e44bc38dd88" />
-![Uploading image.png…]()
+<img width="554" height="225" alt="image" src="https://github.com/user-attachments/assets/f5633365-3fd4-40a0-b387-abcfbd2b05e8" />
 
